@@ -24,7 +24,7 @@ const decryptFormEvent = (event: Event, nkeys?: string) => {
   const { viewKey, editKey } = decodeNKeys(nkeys);
   if (!viewKey) return null;
   const conversationKey = nip44.v2.utils.getConversationKey(
-    viewKey,
+    hexToBytes(viewKey),
     event.pubkey,
   );
   return nip44.v2.decrypt(event.content, conversationKey);

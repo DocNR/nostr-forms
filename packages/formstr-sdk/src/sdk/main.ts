@@ -1,1 +1,1 @@
-export { FormstrSDK } from "./FormstrSDK.js";
+export { FormstrSDK, createEphemeralSigner } from "./FormstrSDK.js";

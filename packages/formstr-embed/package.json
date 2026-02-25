@@ -1,0 +1,22 @@
+{
+  "name": "@formstr/embed",
+  "version": "0.1.0",
+  "description": "Embeddable Nostr form widget — drop in with a single script tag",
+  "main": "dist/formstr-embed.iife.js",
+  "module": "dist/formstr-embed.esm.js",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c --watch"
+  },
+  "dependencies": {
+    "@formstr/sdk": "*"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.0",
+    "@rollup/plugin-commonjs": "^29.0.0",
+    "@rollup/plugin-typescript": "^12.0.0",
+    "rollup": "^4.0.0",
+    "@rollup/plugin-terser": "^0.4.0",
+    "typescript": "^5.2.2"
+  }
+}

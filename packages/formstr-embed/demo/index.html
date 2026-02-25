@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>formstr-embed demo</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1 { font-size: 24px; }
+    p { color: #666; }
+    hr { border: none; border-top: 1px solid #ddd; margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <h1>formstr-embed demo</h1>
+  <p>Auto-init: the form below loads automatically from <code>data-formstr-naddr</code>.</p>
+
+  <!-- Auto-init example -->
+  <div data-formstr-naddr="naddr1qqqqygzxpsj9amsadexample" data-formstr-theme="auto"></div>
+
+  <hr />
+
+  <p>Programmatic example:</p>
+  <div id="programmatic-form"></div>
+
+  <script src="../dist/formstr-embed.iife.js"></script>
+  <script>
+    // Programmatic usage
+    window.Formstr.embed('naddr1qqqqygzxpsj9amsadexample', {
+      container: '#programmatic-form',
+      theme: 'light',
+      onSuccess: function (event) {
+        console.log('Form submitted!', event);
+      },
+      onError: function (err) {
+        console.error('Form error:', err);
+      },
+    });
+  </script>
+</body>
+</html>
